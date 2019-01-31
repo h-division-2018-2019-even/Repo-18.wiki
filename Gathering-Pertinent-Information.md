@@ -27,3 +27,7 @@ This is a mega machine with long lifetime. This massive machine boasts a 2240 kW
 ![](https://badger-robotics.eu/badger/system/files/pictures/concept.png)
 
 This project is being designed and developed by European Union(EU). Main goal of this project is to drill, manoeuvre, localize, map and navigate in underground with equipped tools for constructing horizontal and vertical networks of bores and pipelines. Proposed robotic system will enable the execution of various important tasks having high socio-economic impacts like trenchless construction, cabling, pipeline setup etc.
+
+
+## **SOME DIYS RELATED TO THE GIVEN NEED STATEMENT**
+[TOY EXCAVATOR](https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/)
