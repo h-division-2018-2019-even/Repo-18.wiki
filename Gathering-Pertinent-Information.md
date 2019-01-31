@@ -60,4 +60,9 @@ This project is being designed and developed by European Union(EU). Main goal of
 
 ## **REFERENCES**
 [1] https://www.nasa.gov/topics/technology/features/RASSOR.html
-[2] 
+
+[2] https://www.lectura-specs.com/en/model/construction-machinery/crawler-excavators-jcb/js-460-998628
+
+[3] https://www.liebherr.com/en/ind/products/mining-equipment/mining-excavators/details/r996b.html
+
+[4] https://badger-robotics.eu/ 
