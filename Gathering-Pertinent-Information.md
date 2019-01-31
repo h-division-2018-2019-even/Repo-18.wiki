@@ -13,3 +13,12 @@ Some of the existing solutions to the given problem are mentioned below:
 
 Regolith Advanced Surface Systems Operations Robot - RASSOR, is pronounced as 'razor'. It is a prototype bot and is not ready just yet to be sent in space for operations. It's primarily focused on lunar excavation. This bot is designed to skim lunar soil and feed it to a processing plant to pull out water and ice out of lunar soil to process their chemicals into rocket fuel or breathing air for astronauts. In short this bot could prove helpful in Lunar Colonization. It is being developed at NASA and one of the challenges of its operation is that its light weight, which means it is hard to operate on the moon due to its light weight. Presently its R&D status is not yet released by NASA but its 2.0 version is also in the development stage. 
 
+### **JCB JS 460**
+![](https://www.mascus.co.uk/googlexml/lectura/img/models/998628-no-1.jpg)
+
+This is a crawler excavator which is built to give 305 horsepower and it is the biggest machine segment in crawler excavator category. It's bucket capacity is 2.5 m³. Having such a large volume capacity, this machine can dig the land and gather loads of soil at one go! JCB stopped its production in 2013, but still can be purchased by spending between €350000 and €446000. Its still popular ever since its production in 2001.
+
+### **Liebherr R 996 B**  
+![](https://www.liebherr.com/external/products/products-assets/142574/IMG_390x390/liebherr-R996B.jpg)
+
+This is a mega machine with long lifetime. This massive machine boasts a 2240 kW engine which powers this machine to complete even the most challenging tasks. Additionally this machine's customization compatibility with the company's various tools makes it a versatile machine with high returns. It has a bucket capacity of 36 m³ and a shovel capacity of 34 m³.   
