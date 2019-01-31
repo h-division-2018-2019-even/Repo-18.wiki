@@ -40,3 +40,15 @@ This project is being designed and developed by European Union(EU). Main goal of
 
 
 [3D PRINTED BULLDOZER](https://www.instructables.com/id/A-3D-Printed-Bulldozer/)
+
+
+
+
+
+
+## COMPONENTS AND PARTS NEEDED:          
+
+| SL NO  | Components used | Type | Mechanism/ working | Links |
+| ------------- | ---------|---- |----------------|----------|
+| 1 | IR Sensor | Electric |  An IR sensor is a device which consists a photo-coupler (opto-coupler) made up of a pair of an IR LED and a photodiode . The IR LED emits IR radiation, reception and(or) intensity of reception by which the photodiode dictates the output of the sensor.   | https://www.quora.com/How-does-an-IR-sensor-work |
+| 2 | |                |          |
