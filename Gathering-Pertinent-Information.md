@@ -66,3 +66,14 @@ This project is being designed and developed by European Union(EU). Main goal of
 [3] https://www.liebherr.com/en/ind/products/mining-equipment/mining-excavators/details/r996b.html
 
 [4] https://badger-robotics.eu/ 
+
+[5] https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/
+
+[6] https://www.instructables.com/id/Remote-controlled-excavator/
+
+[7] https://www.instructables.com/id/DIY-Diesel-10-Excavator-Arm/
+
+[8] https://www.instructables.com/id/A-3D-Printed-Bulldozer/
+
+[9] https://www.youtube.com/watch?v=USt2KVE5f24
+
