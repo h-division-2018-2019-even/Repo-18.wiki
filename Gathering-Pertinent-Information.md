@@ -22,3 +22,8 @@ This is a crawler excavator which is built to give 305 horsepower and it is the 
 ![](https://www.liebherr.com/external/products/products-assets/142574/IMG_390x390/liebherr-R996B.jpg)
 
 This is a mega machine with long lifetime. This massive machine boasts a 2240 kW engine which powers this machine to complete even the most challenging tasks. Additionally this machine's customization compatibility with the company's various tools makes it a versatile machine with high returns. It has a bucket capacity of 36 m³ and a shovel capacity of 34 m³.   
+
+### **THE BADGER PROJECT**
+
+
+This project is being designed and developed by European Union(EU). Main goal of this project is to drill, manoeuvre, localize, map and navigate in underground with equipped tools for constructing horizontal and vertical networks of bores and pipelines. Proposed robotic system will enable the execution of various important tasks having high socio-economic impacts like trenchless construction, cabling, pipeline setup etc.
