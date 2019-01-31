@@ -9,39 +9,39 @@ With advent of space age, many countries are trying to study the soil profile of
 
 Some of the existing solutions to the given problem are mentioned below:
 ### **RASSOR**
-[![RASSOR 1.0](https://www.nasa.gov/images/content/721704main_RASSORhill-climbing226x.jpg)]
+![RASSOR 1.0](https://www.nasa.gov/images/content/721704main_RASSORhill-climbing226x.jpg)
 
-Regolith Advanced Surface Systems Operations Robot - RASSOR, is pronounced as 'razor'. It is a prototype bot and is not ready just yet to be sent in space for operations. It's primarily focused on lunar excavation. This bot is designed to skim lunar soil and feed it to a processing plant to pull out water and ice out of lunar soil to process their chemicals into rocket fuel or breathing air for astronauts. In short this bot could prove helpful in Lunar Colonization. It is being developed at NASA and one of the challenges of its operation is that its light weight, which means it is hard to operate on the moon due to its light weight. Presently its R&D status is not yet released by NASA but its 2.0 version is also in the development stage. 
+Regolith Advanced Surface Systems Operations Robot - RASSOR, is pronounced as 'razor'. It is a prototype bot and is not ready just yet to be sent in space for operations. It's primarily focused on lunar excavation. This bot is designed to skim lunar soil and feed it to a processing plant to pull out water and ice out of lunar soil to process their chemicals into rocket fuel or breathing air for astronauts. In short this bot could prove helpful in Lunar Colonization. It is being developed at NASA and one of the challenges of its operation is that its light weight, which means it is hard to operate on the moon due to its light weight. Presently its R&D status is not yet released by NASA but its 2.0 version is also in the development stage.[1] 
 
 ### **JCB JS 460**
 ![](https://www.mascus.co.uk/googlexml/lectura/img/models/998628-no-1.jpg)
 
-This is a crawler excavator which is built to give 305 horsepower and it is the biggest machine segment in crawler excavator category. It's bucket capacity is 2.5 m³. Having such a large volume capacity, this machine can dig the land and gather loads of soil at one go! JCB stopped its production in 2013, but still can be purchased by spending between €350000 and €446000. Its still popular ever since its production in 2001.
+This is a crawler excavator which is built to give 305 horsepower and it is the biggest machine segment in crawler excavator category. It's bucket capacity is 2.5 m³. Having such a large volume capacity, this machine can dig the land and gather loads of soil at one go! JCB stopped its production in 2013, but still can be purchased by spending between €350000 and €446000. Its still popular ever since its production in 2001.[2]
 
 ### **Liebherr R 996 B**  
 ![](https://www.liebherr.com/external/products/products-assets/142574/IMG_390x390/liebherr-R996B.jpg)
 
-This is a mega machine with long lifetime. This massive machine boasts a 2240 kW engine which powers this machine to complete even the most challenging tasks. Additionally this machine's customization compatibility with the company's various tools makes it a versatile machine with high returns. It has a bucket capacity of 36 m³ and a shovel capacity of 34 m³.   
+This is a mega machine with long lifetime. This massive machine boasts a 2240 kW engine which powers this machine to complete even the most challenging tasks. Additionally this machine's customization compatibility with the company's various tools makes it a versatile machine with high returns. It has a bucket capacity of 36 m³ and a shovel capacity of 34 m³.[3]   
 
 ### **THE BADGER PROJECT**
 ![](https://badger-robotics.eu/badger/system/files/pictures/concept.png)
 
-This project is being designed and developed by European Union(EU). Main goal of this project is to drill, manoeuvre, localize, map and navigate in underground with equipped tools for constructing horizontal and vertical networks of bores and pipelines. Proposed robotic system will enable the execution of various important tasks having high socio-economic impacts like trenchless construction, cabling, pipeline setup etc.
+This project is being designed and developed by European Union(EU). Main goal of this project is to drill, manoeuvre, localize, map and navigate in underground with equipped tools for constructing horizontal and vertical networks of bores and pipelines. Proposed robotic system will enable the execution of various important tasks having high socio-economic impacts like trenchless construction, cabling, pipeline setup etc.[4]
 
 
 ## **SOME DIYS RELATED TO THE GIVEN NEED STATEMENT**
-[TOY EXCAVATOR](https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/)
+[TOY EXCAVATOR](https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/)[5]
 
 
-[REMOTE CONTROLLED EXCAVATOR](https://www.instructables.com/id/Remote-controlled-excavator/)
+[REMOTE CONTROLLED EXCAVATOR](https://www.instructables.com/id/Remote-controlled-excavator/)[6]
 
 
-[DIESEL EXCAVATOR ARM](https://www.instructables.com/id/DIY-Diesel-10-Excavator-Arm/)
+[DIESEL EXCAVATOR ARM](https://www.instructables.com/id/DIY-Diesel-10-Excavator-Arm/)[7]
 
 
-[3D PRINTED BULLDOZER](https://www.instructables.com/id/A-3D-Printed-Bulldozer/)
+[3D PRINTED BULLDOZER](https://www.instructables.com/id/A-3D-Printed-Bulldozer/)[8]
 
-[DIY CARDBOARD BULLDOZER](https://www.youtube.com/watch?v=USt2KVE5f24)
+[DIY CARDBOARD BULLDOZER](https://www.youtube.com/watch?v=USt2KVE5f24)[9]
 
 
 
