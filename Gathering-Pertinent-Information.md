@@ -56,3 +56,8 @@ This project is being designed and developed by European Union(EU). Main goal of
 | 2 | Stepper Motor | Electrical |  Stepper motors  have multiple toothed electromagnets arranged around a central gear-shaped piece of iron these electromagnets are energized by an external control circuit. | https://www.elprocus.com/stepper-motor-types-advantages-applications/ |
 | 3 | Servo Motor | Electrical |  | |
 | 4 | Crushers | Mechanical |
+
+
+## **REFERENCES**
+[1] https://www.nasa.gov/topics/technology/features/RASSOR.html
+[2] 
