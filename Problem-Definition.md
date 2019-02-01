@@ -19,11 +19,13 @@
 |3) The amount of soil need to be dug      |
 
 # 1.1 List  of design objectives
- |objectives|safety|affordable|userfriendly|score|
-|-----------|-------|---------|------------|-----|
+ |objectives|safety|affordable|userfriendly|durability|low maintenance|score|
+|-----------|-------|---------|------------|-----|-------|--------|
 |safety|*******|       |        |       |      
-|affordable|       |*******|       |        |       |
-|user friendly|       |       |*******|       |       |
+|affordable|       |*******|       |        |       
+|user friendly|       |       |*******|       |
+|durability|       |       |       |*******|       |
+|low maintenance|       |       |       |       |*******|       |    
 
 # Ranking  of  objectives  in  decreasing  order  of  their  importance 
 1)
