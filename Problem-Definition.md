@@ -1,5 +1,5 @@
-| questions such as|This questions help the designer|
-|---------------------- |------------------|
+| Questions such as| answers to the questions| category|
+|---------------------- |------------------|----------|
 |1)	What  kind  of  bot  do  you  want?|
 |2)	Should  it  be  portable  or  not?|
 |3)	Where  you  want  to  use  this  bot?|
@@ -46,7 +46,8 @@
 
 # Problem  definition  version  1.2:
 
-##           ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an           amount of soil. The weight of the bot must not be more than          kg’s. the price of the excavation bot must not exceed a total amount of             rupees.
+##          ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an___amount of soil. The weight of the bot must not be more than___kg’s. the price of the excavation bot must not exceed a total amount of_____rupees.
+
 
 # 1.4	 List  of  functions:
 1)
