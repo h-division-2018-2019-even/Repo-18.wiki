@@ -54,8 +54,9 @@ This project is being designed and developed by European Union(EU). Main goal of
 | ------------- |---------------|---- |---------------------------------|------|
 | 1 | IR Sensor | Electrical |  An IR sensor is a device which consists a photo-coupler (opto-coupler) made up of a pair of an IR LED and a photodiode . The IR LED emits IR radiation, reception and(or) intensity of reception by which the photodiode dictates the output of the sensor.   | https://www.quora.com/How-does-an-IR-sensor-work |
 | 2 | Stepper Motor | Electrical |  Stepper motors  have multiple toothed electromagnets arranged around a central gear-shaped piece of iron these electromagnets are energized by an external control circuit. | https://www.elprocus.com/stepper-motor-types-advantages-applications/ |
-| 3 | Servo Motor | Electrical |  | |
-| 4 | Crushers | Mechanical |
+| 3 | Servo Motor | Electrical |  It is a device used to rotate an object at a specific angle or push it by some exact distance. | https://circuitdigest.com/article/servo-motor-basics |
+| 4 | Switches | Mechanical | Switches are used to control the control the flow of electricity through the device |  https://www.globalspec.com/productfinder/mechanical_components |
+| 5 |  ||||
 
 
 ## **REFERENCES**
