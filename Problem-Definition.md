@@ -17,25 +17,30 @@
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
 |-----------------|------------------|
-|1) The cost of the bot should be below   |
-|2) The mass of the bot should be below    |
-|3) The amount of soil need to be dug      |
+|1) The cost of the bot should be below   | The cost of the bot should not exceed Rs 5000
+|2) The weight of the bot should be below | The weight of the bot should not exceed 5 kg
+|3) The place where it can be used        | It should be used on rough and dry land 
+|4) The group of people who can use it    | The age of people should be greater than 16 
+|5) The size of the bot should be below   | The size should not be more than 30 cm
+
 
 # 1.1 List  of design objectives
  |objectives|safety|affordable|userfriendly|durability|low maintenance|score|
 |-----------|-------|---------|------------|-----|-------|--------|
-|safety|*******|       |        |       |      
-|affordable|       |*******|       |        |       
-|user friendly|       |       |*******|       |
-|durability|       |       |       |*******|       |
-|low maintenance|       |       |       |       |*******|       |    
+|safety|*******|   1    |   1     |   1    |   1   |   4   |
+|affordable|   0   |*******|   1    |   1   |   1   |   3   |       
+|user friendly|  0   |   0   |*******|  1   |   1   |   2   |
+|durability|   0   |   0   |   0   |*******|  1   |   1   |
+|low maintenance|  0   |  0   |   0   |   0   |*******|   0   |    
 
 # Ranking  of  objectives  in  decreasing  order  of  their  importance 
-1)
+1) Safety
 
-2)
+2) Affordable
 
-3)
+3) User friendly
+
+4) Durability
 
 # Problem  definition  version  1.1: 
 
