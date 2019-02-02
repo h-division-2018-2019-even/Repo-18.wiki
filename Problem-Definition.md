@@ -47,7 +47,7 @@
 
 # Problem  definition  version  1.1: 
 
-###  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravels) for scientific study. The bot should have safety standards, should be affordable, should be user-friendly, durable and should have low maintenance.
+###  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have safety standards, should be affordable, should be user-friendly, durable and should have low maintenance.
 
 # 1.3    List  of  constraints:
 
@@ -66,15 +66,17 @@
 
 
 # 1.4	 List  of  functions:
-1)   
+   It should sense the moisture content in the sample.
 
-2)
+   It should detect the presence of chemical elements in the sample.
 
-3)
+   It should be interactive with the user.
+
+  It should be able to tackle the obstacles in its way.
 
 #    Problem  definition  version  1.3:
 
-##          I.S.R.O in its next project to moon known as Chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dig an___amount of soil. The weight of the bot must not be more than 5 kgs. the price of the excavation bot must not exceed a total amount of 5000 rupees.
+##       ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have safety standards, should be affordable, should be user-friendly, durable and should have low maintenance. The price of the bot must not exceed 5000 INR, it should at least dig 5 cubics cm of soil, should not weigh more than 5 kgs and should not exceed the dimensions (30 x 30 x 20)cm. It should sense the moisture content in the sample. It should detect the presence of chemical elements in the sample. It should be interactive with the user. It should be able to tackle the obstacles in its way.    
 
 
 
