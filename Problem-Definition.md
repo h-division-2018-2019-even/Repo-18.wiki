@@ -48,15 +48,17 @@
 
 # 1.3    List  of  constraints:
 
-1) price of the bot  should  not  exceed        rupees.
+1) price of the bot  should  not  exceed 5000 rupees.
 
 2) The bot  must  be able to dig a        amount of soil.
 
-3) The  bot  should not weight more than         kg’s.
+3) The  bot  should not weight more than 5 kg’s.
+
+4) The size of the bot must not exceed 30cm. 
 
 # Problem  definition  version  1.2:
 
-##          ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an___amount of soil. The weight of the bot must not be more than___kg’s. the price of the excavation bot must not exceed a total amount of_____rupees.
+##          I.S.R.O in its next project to moon known as Chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an___amount of soil. The weight of the bot must not be more than 5 kg’s. the price of the excavation bot must not exceed a total amount of 5000 rupees.
 
 
 # 1.4	 List  of  functions:
@@ -66,7 +68,7 @@
 
 #    Problem  definition  version  1.3:
 
-##           ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an___amount of soil. The weight of the bot must not be more than___kg’s. the price of the excavation bot must not exceed a total amount of_____rupees.
+##          I.S.R.O in its next project to moon known as Chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. The bot must be able to dug an___amount of soil. The weight of the bot must not be more than 5 kg’s. the price of the excavation bot must not exceed a total amount of 5000 rupees.
 
 
 
