@@ -47,7 +47,7 @@
 
 # Problem  definition  version  1.1: 
 
-###  ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. 
+###  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravels) for scientific study. 
 
 # 1.3    List  of  constraints:
 
