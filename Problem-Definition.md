@@ -1,11 +1,11 @@
 | Questions such as| Answer of the question| Category|
 |---------------------- |------------------|----------|
-|1)	What kind of bot do you want?| An excavating bot |Objective
-|2)	Should it be portable or not?| Yes, it should be portable |Objective
-|3)	Where do you want to use this bot?| On Earth and on Lunar surface |Objective
-|4)     Which group of people can use it?| Scientists, mining companies, geologists |Objective
-|5)     What other features are expected?| It should work steadily even on the inclined planes |Objective
-|6)	How  much  should  it  cost ?| not more than INR 5000 |Constraint
+|1)	What kind of bot do you want?| An excavating bot. |Objective
+|2)	Should it be portable or not?| Yes, it should be portable. |Objective
+|3)	Where do you want to use this bot?| On Earth and on Lunar surface. |Objective
+|4)     Which group of people can use it?| Scientists, mining companies, geologists. |Objective
+|5)     What other features are expected?| It should work steadily even on the inclined planes. |Objective
+|6)	How much should it cost?| Not more than INR 5000. |Constraint
 |7)	What shape and materials can the bot be made of?| The cuboidal shape and carbon fibre body |Constraint
 |8)	What is the maximum weight of the bot?| 5 kgs |Constraint
 |9)     What should be the size of the bot?| (30 x 30 x 20)cm |Constraint
