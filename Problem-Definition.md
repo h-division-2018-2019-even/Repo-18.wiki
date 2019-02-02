@@ -64,8 +64,10 @@
 
 
 # 1.4	 List  of  functions:
-1)
+1)   
+
 2)
+
 3)
 
 #    Problem  definition  version  1.3:
