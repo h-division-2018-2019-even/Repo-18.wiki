@@ -1,16 +1,18 @@
 | Questions such as| Answer of the question| Category|
 |---------------------- |------------------|----------|
-|1)	What  kind  of  bot  do  you  want?|
+|1)	What  kind  of  bot  do  you  want?| |Objective
 |2)	Should  it  be  portable  or  not?| |Objective
-|3)	Where  you  want  to  use  this  bot?|
-|4)     Which group of people can use it?|
-|5)     What other features are expected?|
-|6)	How  much  should  it  cost ?|
-|7)	Dow much amount of sample is needed?|
-|8)	What is the maximum mass of the bot?| |Constraint
-|9)     What should be the size of the bot?|
-|10)    What help is expected from the bot?|
-|11)    How it will make work easy?|
+|3)	Where do you  want  to  use  this  bot?| |Objective
+|4)     Which group of people can use it?| |Objective
+|5)     What other features are expected?| |Objective
+|6)	How  much  should  it  cost ?| |Constraint
+|7)	What shape and materials can the bot be made of?| |Constraint
+|8)	What is the maximum weight of the bot?| |Constraint
+|9)     What should be the size of the bot?| |Constraint
+|10     What should be the working speed of the bot?| |Constraint
+|11)    What help is expected from the bot?| |Function
+|12)    What learning is expected for user?| |Function
+|13)    How should the bot interact with the user?| |Function
 
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
