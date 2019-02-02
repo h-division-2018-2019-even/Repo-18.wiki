@@ -2,7 +2,7 @@
 |---------------------- |------------------|----------|
 |1)	What kind of bot do you want?| An excavating bot. |Objective
 |2)	Should it be portable or not?| Yes, it should be portable. |Objective
-|3)	Where do you want to use this bot?| On Earth and on Lunar surface. |Objective
+|3)	Where do you want to use this bot?| On Earth (mountainous and hilly regions) and on Lunar surface. |Objective
 |4)     Which group of people can use it?| Scientists, mining companies, geologists. |Objective
 |5)     What other features are expected?| It should work steadily even on the inclined planes. |Objective
 |6)	How much should it cost?| Not more than INR 5000. |Constraint
@@ -17,11 +17,7 @@
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
 |-----------------|------------------|
-|1) The cost of the bot should be below   | The cost of the bot should not exceed Rs 5000
-|2) The weight of the bot should be below | The weight of the bot should not exceed 5 kg
-|3) The place where it can be used        | It should be used on rough and dry land 
-|4) The group of people who can use it    | The age of people should be greater than 16 
-|5) The size of the bot should be below   | The size should not be more than 30 cm
+|                 |                  |
 
 
 # 1.1 List  of design objectives
