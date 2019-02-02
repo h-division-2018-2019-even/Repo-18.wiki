@@ -10,9 +10,10 @@
 |8)	What is the maximum weight of the bot?| |Constraint
 |9)     What should be the size of the bot?| |Constraint
 |10     What should be the working speed of the bot?| |Constraint
-|11)    What help is expected from the bot?| |Function
-|12)    What learning is expected for user?| |Function
-|13)    How should the bot interact with the user?| |Function
+|11)    Should the bot sense moisture level in the soil?| |Function
+|12)    Should the bot detect chemical elements in the soil?| |Function
+|13)    Do you want the bot to be interactive with the user?| |Function
+|14)    Do you want the bot to tackle the obstacles in front of it?| |Function 
 
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
