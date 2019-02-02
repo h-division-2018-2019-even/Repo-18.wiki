@@ -17,8 +17,10 @@
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
 |-----------------|------------------|
-|                 |                  |
-
+| 1) Based on the usage of the bot. | The bot should be able to operate on rough and uneven terrain steadily. |
+| 2) Based on the amount of time spent in excavating. | The bot should be able to operate for 2-3 hours. |
+| 3) Based on the functions of the bot. | The bot should have onboard sensors for data collection. |
+| 4) Based on the control system of the bot. | The bot should be controlled using a Bluetooth controller. |
 
 # 1.1 List  of design objectives
  |objectives|safety|affordable|userfriendly|durability|low maintenance|score|
