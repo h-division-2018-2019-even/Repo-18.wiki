@@ -42,6 +42,8 @@
 
 4) Durability
 
+5) low maintenance
+
 # Problem  definition  version  1.1: 
 
 ###  ISRO in its next project to moon known as chandrayan is willing to have an excavation bot which can be useful in collecting samples from the moon which would help in scientific study. 
@@ -50,7 +52,7 @@
 
 1) price of the bot  should  not  exceed 5000 rupees.
 
-2) The bot  must  be able to dig a        amount of soil.
+2) The bot  must  be able to dig an ________ amount of soil.
 
 3) The  bot  should not weight more than 5 kg’s.
 
