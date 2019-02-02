@@ -1,19 +1,18 @@
 | Questions such as| Answer of the question| Category|
 |---------------------- |------------------|----------|
-|1)	What kind of bot do you want?| |Objective
-|2)	Should  it  be  portable  or  not?| |Objective
-|3)	Where do you  want  to  use  this  bot?| |Objective
-|4)     Which group of people can use it?| |Objective
-|5)     What other features are expected?| |Objective
-|6)	How  much  should  it  cost ?| |Constraint
-|7)	What shape and materials can the bot be made of?| |Constraint
-|8)	What is the maximum weight of the bot?| |Constraint
-|9)     What should be the size of the bot?| |Constraint
-|10     What should be the working speed of the bot?| |Constraint
-|11)    Should the bot sense moisture level in the soil?| |Function
-|12)    Should the bot detect chemical elements in the soil?| |Function
-|13)    Do you want the bot to be interactive with the user?| |Function
-|14)    Do you want the bot to tackle the obstacles in front of it?| |Function 
+|1)	What kind of bot do you want?| An excavating bot |Objective
+|2)	Should it be portable or not?| Yes, it should be portable |Objective
+|3)	Where do you want to use this bot?| On Earth and on Lunar surface |Objective
+|4)     Which group of people can use it?| Scientists, mining companies, geologists |Objective
+|5)     What other features are expected?| It should work steadily even on the inclined planes |Objective
+|6)	How  much  should  it  cost ?| not more than INR 5000 |Constraint
+|7)	What shape and materials can the bot be made of?| The cuboidal shape and carbon fibre body |Constraint
+|8)	What is the maximum weight of the bot?| 5 kgs |Constraint
+|9)     What should be the size of the bot?| (30 x 30 x 20)cm |Constraint
+|10)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
+|11)    Should the bot detect chemical elements in the soil?| Yes, it should. |Function
+|12)    Do you want the bot to be interactive with the user?| Yes, it should display the collected data too. |Function
+|13)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
 
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
@@ -61,7 +60,7 @@
 
 # Problem  definition  version  1.2:
 
-##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have safety standards, should be affordable, should be user-friendly, durable and should have low maintenance. The price of the bot must not exceed 5000 INR, it should at least dig 5 cubics cm of soil, should not weigh more than 5 kgs and should not exceed the dimensions (30 x 30 x 20)cm.
+##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have safety standards, should be affordable, should be user-friendly, durable and should have low maintenance. The price of the bot must not exceed INR 5000, it should at least dig 5 cubics cm of soil, should not weigh more than 5 kgs and should not exceed the dimensions (30 x 30 x 20)cm.
 
 
 
