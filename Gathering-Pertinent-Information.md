@@ -58,7 +58,7 @@ This project is being designed and developed by European Union(EU). Main goal of
 | 4 | Switches | Mechanical | Switches are used to control the flow of electricity through the device |  https://www.globalspec.com/productfinder/mechanical_components |
 | 5 | Ball Bearings | Mechanical | Ball bearings are used to minimise the friction between any two bodies in contact | https://www.globalspec.com/productfinder/mechanical_components |
 | 6 | Resistor | Electrical | Resistors are used to supply controlled electricity to the device ||
-| 7 | DC Motor | Electrical | ||
+| 7 | DC Motor | Electrical | DC Motor works on the following  principle that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force" | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html?m=1 |
 
 ## **REFERENCES**
 [1] https://www.nasa.gov/topics/technology/features/RASSOR.html
