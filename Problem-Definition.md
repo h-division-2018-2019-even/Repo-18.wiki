@@ -25,10 +25,10 @@
 | 6) Control | Remote. |
 
 # 1.1 List of design objectives
-       a. The bot must be **affordable**(less initial cost,low maintenance).
-       b. The bot must be made **safe**.
-       c. The bot should be **user friendly**(easy to use).
-       d. The bot should be **durable**.
+       a. The bot must be affordable(less initial cost,low maintenance).
+       b. The bot must be made safe.
+       c. The bot should be user friendly(easy to use).
+       d. The bot should be durable.
 
 # 1.2 Prioritize the identified design objectives
 ## Pair-wise Comparison Chart(PCC)
