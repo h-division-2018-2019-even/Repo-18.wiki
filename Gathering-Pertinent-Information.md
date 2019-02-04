@@ -48,17 +48,18 @@ This project is being designed and developed by European Union(EU). Main goal of
 
 
 
-## COMPONENTS AND PARTS NEEDED:          
+## COMPONENTS AND PARTS MAY BE NEEDED:          
 
 | SL NO  | Components used | Type | Mechanism/ working | Links |
 | ------------- |---------------|---- |---------------------------------|------|
-| 1 | IR Sensor | Electrical |  An IR sensor is a device which consists a photo-coupler (opto-coupler) made up of a pair of an IR LED and a photodiode . The IR LED emits IR radiation, reception and(or) intensity of reception by which the photodiode dictates the output of the sensor.   | https://www.quora.com/How-does-an-IR-sensor-work |
-| 2 | Stepper Motor | Electrical |  Stepper motors  have multiple toothed electromagnets arranged around a central gear-shaped piece of iron these electromagnets are energized by an external control circuit. | https://www.elprocus.com/stepper-motor-types-advantages-applications/ |
+| 1 | IR Sensor | Electrical |  An IR sensor is a device which consists a photo-coupler (opto-coupler) made up of a pair of an IR LED and a photodiode. The IR LED emits IR radiation, reception and(or) intensity of reception by which the photodiode dictates the output of the sensor.   | https://www.quora.com/How-does-an-IR-sensor-work |
+| 2 | Stepper Motor | Electrical |  Stepper motors have multiple toothed electromagnets arranged around a central gear-shaped piece of iron these electromagnets are energized by an external control circuit. | https://www.elprocus.com/stepper-motor-types-advantages-applications/ |
 | 3 | Servo Motor | Electrical |  It is a device used to rotate an object at a specific angle or push it by some exact distance. | https://circuitdigest.com/article/servo-motor-basics |
 | 4 | Switches | Mechanical | Switches are used to control the flow of electricity through the device |  https://www.globalspec.com/productfinder/mechanical_components |
 | 5 | Ball Bearings | Mechanical | Ball bearings are used to minimise the friction between any two bodies in contact | https://www.globalspec.com/productfinder/mechanical_components |
 | 6 | Resistor | Electrical | Resistors are used to supply controlled electricity to the device ||
-| 7 | DC Motor | Electrical | DC Motor works on the following  principle that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force" | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html?m=1 |
+| 7 | DC Motor | Electrical | DC Motor works on the following principle that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force" | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html?m=1 |
+| 8 | Arduino Mega 2560 | Electronic | Its a microcontroller with many digital pins (54), it has analogue and digital inputs, out of 54 digital inputs/output pins 15 can be used as PWH outputs, 16 analogue inputs. It can be programmed using IDE. | https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK |
 
 ## **REFERENCES**
 [1] https://www.nasa.gov/topics/technology/features/RASSOR.html
