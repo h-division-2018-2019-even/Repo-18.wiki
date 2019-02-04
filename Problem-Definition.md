@@ -23,6 +23,7 @@
 | 4) Obstacle Detection and Sensing | Ultrasonic sensors. |
 | 5) Path Detection | Proximity Sensors. |
 | 6) Control | Remote. |
+| 7) Chemical Elements Detection | IR Reciever and IR Transmiter. |
 
 # 1.1 List of design objectives
 | SR No  | Objectives |
