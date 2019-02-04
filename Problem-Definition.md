@@ -37,13 +37,13 @@
    
 # 1.2 Prioritize the identified design objectives
 ## Pair-wise Comparison Chart(PCC)
- |objectives|safety|affordable|user friendly|durability|low maintenance|score|
+ |Objectives|Safety|Affordable|User friendly|Durability|Low maintenance|Score|
 |-----------|-------|---------|------------|-----|-------|--------|
-|**safety**|*******|   1    |   1     |   1    |   1   |   4   |
-|**affordable**|   0   |*******|   1    |   1   |   1   |   3   |       
-|**user friendly**|  0   |   0   |*******|  1   |   1   |   2   |
-|**durability**|   0   |   0   |   0   |*******|  1   |   1   |
-|**low maintenance**|  0   |  0   |   0   |   0   |*******|   0   |    
+|**Safety**|*******|   1    |   1     |   1    |   1   |   4   |
+|**Affordable**|   0   |*******|   1    |   1   |   1   |   3   |       
+|**User friendly**|  0   |   0   |*******|  1   |   1   |   2   |
+|**Durability**|   0   |   0   |   0   |*******|  1   |   1   |
+|**Low maintenance**|  0   |  0   |   0   |   0   |*******|   0   |    
 
 # Ranking  of  objectives  in  decreasing  order  of  their  importance 
 1) Safety
