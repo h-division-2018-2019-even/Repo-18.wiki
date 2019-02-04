@@ -62,7 +62,7 @@
 
 # 1.3    List  of  constraints:
 
-1) price of the bot should not exceed 4000 rupees.
+1) Price of the bot should not exceed 4000 rupees.
 
 2) The bot must be able to dig at least 5 cubics cm of soil.
 
