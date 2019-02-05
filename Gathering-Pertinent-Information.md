@@ -60,7 +60,7 @@ This project is being designed and developed by European Union(EU). Main goal of
 | 6 | Resistor | Electrical | Resistors are used to supply controlled electricity to the device ||
 | 7 | DC Motor | Electrical | DC Motor works on the following principle that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force" | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html?m=1 |
 | 8 | Arduino Mega 2560 | Electrical | Its a microcontroller with many digital pins (54), it has analogue and digital inputs, out of 54 digital inputs/output pins 15 can be used as PWH outputs, 16 analogue inputs. It can be programmed using IDE. | https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK |
-| 9 | Track and Wheel | Mechanical |
+| 9 | Track and Wheel | Mechanical | The large surface area of track distributes the weight of the bot better than the steel or rubber tyres of an equivalent bot. This also enables bot to travel on soft surfaces with less chance of getting stuck and sinking. The threads of the track provide good traction in soft surfaces. | https://en.wikipedia.org/wiki/Continuous_track |
 
 ## **REFERENCES**
 [1] https://www.nasa.gov/topics/technology/features/RASSOR.html
