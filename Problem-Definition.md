@@ -7,7 +7,6 @@
 |5)     What other features are expected?| It should work steadily even on the inclined planes. |Objective
 |6)	How much should it cost?| Not more than INR 4000. |Constraint
 |8)	What is the maximum weight of the bot?| 3 kgs |Constraint
-|9)     What should be the size of the bot?| (30 x 30 x 20)cm |Constraint
 |10)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
 |13)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
 
