@@ -59,7 +59,8 @@ This project is being designed and developed by European Union(EU). Main goal of
 | 5 | Ball Bearings | Mechanical | Ball bearings are used to minimise the friction between any two bodies in contact | https://www.globalspec.com/productfinder/mechanical_components |
 | 6 | Resistor | Electrical | Resistors are used to supply controlled electricity to the device ||
 | 7 | DC Motor | Electrical | DC Motor works on the following principle that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force" | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html?m=1 |
-| 8 | Arduino Mega 2560 | Electronic | Its a microcontroller with many digital pins (54), it has analogue and digital inputs, out of 54 digital inputs/output pins 15 can be used as PWH outputs, 16 analogue inputs. It can be programmed using IDE. | https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK |
+| 8 | Arduino Mega 2560 | Electrical | Its a microcontroller with many digital pins (54), it has analogue and digital inputs, out of 54 digital inputs/output pins 15 can be used as PWH outputs, 16 analogue inputs. It can be programmed using IDE. | https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK |
+| 9 | Track and Wheel | Mechanical |
 
 ## **REFERENCES**
 [1] https://www.nasa.gov/topics/technology/features/RASSOR.html
