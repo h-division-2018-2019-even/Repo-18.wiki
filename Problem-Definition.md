@@ -26,8 +26,8 @@
 | ------------- | ------------- |
 | a | The bot must be safe to use. |
 | b | The bot should be easy to use. |
-
-
+| c | The bot should be able to dig the soil. |
+| d | The bot should be able to store the collected sample. | 
 
    
 # 1.2 Prioritize the identified design objectives
