@@ -24,10 +24,9 @@
 # 1.1 List of design objectives
 | SR No  | Objectives |
 | ------------- | ------------- |
-| a.  | The bot must be affordable(less initial cost).  |
-| b.  | The bot must be made according to safety standards. |
-| c.  | The bot should be user-friendly (easy to use). |
-| d.  | The bot should be durable. |
+| b.  | The bot must be safe to use. |
+| c.  | The bot should be easy to use. |
+
 
 
    
