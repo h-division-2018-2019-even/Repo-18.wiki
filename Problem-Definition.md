@@ -73,13 +73,11 @@
 
 # 1.4	 List  of  functions:
 
-1) It should sense the moisture content in the sample.
+1) It should store the the sample collected. 
+  
+2) It should sense the moisture in the sample.
 
-2) It should detect the presence of chemical elements in the sample.
-
-3) It should be interactive with the user.
-
-4) It should be able to tackle the obstacles in its way.
+3) It should be able to tackle the obstacles in its way.
 
 #    Problem  definition  version  1.3:
 
