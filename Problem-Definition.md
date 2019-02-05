@@ -8,7 +8,7 @@
 |6)	How much should it cost?| Not more than INR 4000. |Constraint
 |7)	What is the maximum weight of the bot?| 3 kgs |Constraint
 |8)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|9)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
+|9)    Should the bot detect the obstacle?| Yes, it should. |Function 
 
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
