@@ -6,9 +6,9 @@
 |4)     Which group of people can use it?| Scientists, mining companies, geologists. |Objective
 |5)     What other features are expected?| It should work steadily even on the inclined planes. |Objective
 |6)	How much should it cost?| Not more than INR 4000. |Constraint
-|8)	What is the maximum weight of the bot?| 3 kgs |Constraint
-|10)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|13)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
+|7)	What is the maximum weight of the bot?| 3 kgs |Constraint
+|8)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
+|9)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
 
 # Requirement  table  from  the  survey
 | Observation  and  from  Lit.survey|Requirements|
@@ -24,8 +24,8 @@
 # 1.1 List of design objectives
 | SR No  | Objectives |
 | ------------- | ------------- |
-| b.  | The bot must be safe to use. |
-| c.  | The bot should be easy to use. |
+| a | The bot must be safe to use. |
+| b | The bot should be easy to use. |
 
 
 
