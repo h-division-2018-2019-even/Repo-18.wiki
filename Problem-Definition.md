@@ -9,8 +9,6 @@
 |8)	What is the maximum weight of the bot?| 3 kgs |Constraint
 |9)     What should be the size of the bot?| (30 x 30 x 20)cm |Constraint
 |10)    Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|11)    Should the bot detect chemical elements in the soil?| Yes, it should. |Function
-|12)    Do you want the bot to be interactive with the user?| Yes, it should display the collected data too. |Function
 |13)    Do you want the bot to tackle the obstacles in front of it?| Yes, it should. |Function 
 
 # Requirement  table  from  the  survey
