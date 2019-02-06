@@ -24,7 +24,7 @@
 | SR No  | Objectives |
 | ------------- | ------------- |
 | a | The bot must be safe to use. |
-| b | The bot should be easy to use. |
+| b | The bot should be user-friendly. |
 | c | The bot should be able to dig the soil. |
 | d | The bot should be able to store the collected sample. | 
 
