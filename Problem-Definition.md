@@ -6,7 +6,7 @@
 |4) |    What other features are expected?| It should work steadily even on the inclined planes and should be safe to use. |Objective
 |5) |	How much should it cost?| Not more than INR 4000. |Constraint
 |6) |	What is the maximum weight of the bot?| 3 kg |Constraint
-|7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraints
+|7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraint
 |8) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
 |9) |   Should the bot detect the obstacle?| Yes, it should. |Function
 |10) |  Should the bot store the collected sample?| Yes, it should. | Function 
