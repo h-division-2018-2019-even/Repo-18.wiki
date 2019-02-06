@@ -9,12 +9,13 @@
 |7) |	What is the maximum weight of the bot?| 3 kg |Constraint
 |8) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraints
 |9) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|10) |   Should the bot detect the obstacle?| Yes, it should. |Function 
+|10) |   Should the bot detect the obstacle?| Yes, it should. |Function
+|11) |  Should the bot store the collected sample?| Yes, it should. | Function 
 
 # Requirement  table  from  the  survey
 | Requirements | Observation  and  from  Lit.survey |
 |-----------------|------------------|
-| 1) Locomotion | Track or wheels is necessary for the bot to be moved . |
+| 1) Locomotion | Track-and-wheels is necessary for the bot to be moved. |
 | 2) Moisture sensing | For the proper mobility and excavation the bot should sense the moisture in the soil. |
 | 3) Control | For the proper functioning of the bot. |
 | 4) Wireless Communication | This is essential to so that the bot can be controlled easily. |
