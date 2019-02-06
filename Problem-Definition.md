@@ -5,11 +5,14 @@
 |3) | 	Where do you want to use this bot?| On Earth (mountainous and hilly regions) and on Lunar surface. |Objective
 |4) |    What other features are expected?| It should work steadily even on the inclined planes and should be safe to use. |Objective
 |5) |	How much should it cost?| Not more than INR 4000. |Constraint
-|6) |	What is the maximum weight of the bot?| 3 kg |Constraint
-|7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraint
-|8) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|9) |   Should the bot detect the obstacle?| Yes, it should. |Function
-|10) |  Should the bot store the collected sample?| Yes, it should. | Function 
+|6) |	What is the maximum weight of the bot?| 3 kg. |Constraint
+|7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm. | Constraint
+|8) | How deep do you want the bot to dig the soil? | At least 5 cm. | Constraint 
+|9) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
+|10) |   Should the bot detect the obstacle?| Yes, it should. |Function
+|11) |  Should the bot store the collected sample? | Yes, it should. | Function 
+|12) | Should the bot be controlled wirelessly? | Yes, it should. | Function
+|13) | Should the bot have the ability to be controlled by wired control remote as a backup? | Yes, it should have wired control compactibility. | Function
 
 # Requirement  table  from  the  survey
 | Requirements | Observation and from  Lit.survey |
