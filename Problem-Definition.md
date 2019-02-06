@@ -52,7 +52,7 @@
 
 # Problem  definition  version  1.1: 
 
-##  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users.
+##  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should be able to dig the soil. The bot must be easily controlled by the user and also should not harm the users.
 
 # 1.3    List  of  constraints:
 
