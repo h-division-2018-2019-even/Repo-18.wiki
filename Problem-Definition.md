@@ -1,19 +1,18 @@
 |Sr No.| Questions such as| Answer of the question| Category|
 |-------|--------------- |------------------|----------|
-|1) |	What kind of bot do you want?| An excavating bot. |Objective
-|2) |	Should it be portable or not?| Yes, it should be portable. |Objective
+|1) |	What kind of bot do you want?| An excavating bot that digs the soil. |Objective
+|2) |	Should it be portable or not?| Yes, it should be portable and user-friendly. |Objective
 |3) | 	Where do you want to use this bot?| On Earth (mountainous and hilly regions) and on Lunar surface. |Objective
-|4) |  Which group of people can use it?| Scientists, mining companies, geologists. |Objective
-|5) |    What other features are expected?| It should work steadily even on the inclined planes. |Objective
-|6) |	How much should it cost?| Not more than INR 4000. |Constraint
-|7) |	What is the maximum weight of the bot?| 3 kg |Constraint
-|8) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraints
-|9) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|10) |   Should the bot detect the obstacle?| Yes, it should. |Function
-|11) |  Should the bot store the collected sample?| Yes, it should. | Function 
+|4) |    What other features are expected?| It should work steadily even on the inclined planes and should be safe to use. |Objective
+|5) |	How much should it cost?| Not more than INR 4000. |Constraint
+|6) |	What is the maximum weight of the bot?| 3 kg |Constraint
+|7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm | Constraints
+|8) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
+|9) |   Should the bot detect the obstacle?| Yes, it should. |Function
+|10) |  Should the bot store the collected sample?| Yes, it should. | Function 
 
 # Requirement  table  from  the  survey
-| Requirements | Observation  and  from  Lit.survey |
+| Requirements | Observation and from  Lit.survey |
 |-----------------|------------------|
 | 1) Locomotion | Track-and-wheels is necessary for the bot to be moved. |
 | 2) Moisture sensing | For the proper mobility and excavation the bot should sense the moisture in the soil. |
@@ -44,13 +43,13 @@
 
 2)  Collection
 
-3) User friendly
+3) User-friendly
 
 4) Safe to use
 
 # Problem  definition  version  1.1: 
 
-##  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users .
+##  ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users.
 
 # 1.3    List  of  constraints:
 
@@ -63,13 +62,13 @@
 
 # Problem  definition  version  1.2:
 
-##     ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users . The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg .
+##     ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg.
 
 
 
 # 1.4	 List  of  functions:
 
-1) It should store the the sample collected. 
+1) It should store the sample collected. 
   
 2) It should sense the moisture in the soil.
 
