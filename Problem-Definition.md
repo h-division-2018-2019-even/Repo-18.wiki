@@ -86,7 +86,7 @@
 
 #    Problem  definition  version  1.3:
 
-##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg. The bot must store the excavated samples. It should sense the moisture content in the soil. It should be able to analyse the obstacles in its way. It should be controlled wirelessly.   
+##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg. The bot should at least dig 5 cm deep in the soil. The dimensions of the bot should not exceed (30 X 20 X 10) cm. The bot must store the excavated samples. It should sense the moisture content in the soil. It should be able to detect the obstacles in its way. It should be controlled wirelessly.   
 
 
 
