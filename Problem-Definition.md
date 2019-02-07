@@ -8,11 +8,11 @@
 |6) |	What is the maximum weight of the bot?| 3 kg. |Constraint
 |7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm. | Constraint
 |8) | How deep do you want the bot to dig the soil? | At least 5 cm. | Constraint 
-|9) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
-|10) |   Should the bot detect the obstacle?| Yes, it should. |Function
-|11) |  Should the bot store the collected sample? | Yes, it should. | Function 
-|12) | Should the bot be controlled wirelessly? | Yes, it should. | Function
-|13) | Should the bot have the ability to be controlled by wired control remote as a backup? | Yes, it should have wired control compatibility. | Function
+|9) | What are the maximum dimensions of the bot? | Should not exceed (30 X 20 X 10) cm. | Constraint
+|10) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
+|11) |   Should the bot detect the obstacle?| Yes, it should. |Function
+|12) |  Should the bot store the collected sample? | Yes, it should. | Function 
+|13) | Should the bot be controlled wirelessly? | Yes, it should. | Function
 
 # Requirement  table  from  the  survey
 | Requirements | Observation and from  Lit.survey |
@@ -64,10 +64,12 @@
 
 4) The bot should at least dig 5 cm deep in the soil.
 
+5) The bot should be made within dimensions of (30 X 20 X 10) cm.
+
 
 # Problem  definition  version  1.2:
 
-##     ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg and it should be able to dig 5 cm deep in the soil.
+##     ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg and it should be able to dig 5 cm deep in the soil. The dimensions of the bot should not exceed (30 X 20 X 10) cm.
 
 
 
@@ -77,15 +79,14 @@
   
 2) It should sense the moisture in the soil.
 
-3) It should be able to analyse the obstacles in its way.
+3) It should be able to detect the obstacles in its way.
 
 4) It should be wirelessly controlled.
 
-5) In the case of control emergency, it should also be controlled by a wired control system(wired control remote).
 
 #    Problem  definition  version  1.3:
 
-##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg. The bot must store the excavated samples. It should sense the moisture content in the soil. It should be able to analyse the obstacles in its way. It should be controlled wirelessly. In the case, if the wireless control system fails, a wired control system(wired control remote) should be able to control the bot.  
+##      ISRO in its next Chandrayan project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot must be easily controlled by the user and also should not harm the users. The price of the bot must not exceed INR 4000, it should at least dig 5 cubic cm of soil, should not weigh more than 3 kg. The bot must store the excavated samples. It should sense the moisture content in the soil. It should be able to analyse the obstacles in its way. It should be controlled wirelessly.   
 
 
 
