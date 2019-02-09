@@ -16,10 +16,20 @@
 
 # **USER INTERACTION - SYSTEM BEHAVIOR TABLE**
 
-| USER INTERACTION | SYSTEM BEHAVIOR |
-|------------------|-----------------|
-| 
+(1) SWITCH ON/OFF
 
+| SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
+|-------|------------------|-----------------|
+| 1.| Press the switch on button. | It completes the circuit |
+| -| - | Electricity (energy) flow starts |
+| 2.| Press the switch off button. | It breaks the circuit |
+| -| - | Electricity (energy) flow stops |
+
+(2) MOVEMENT
+
+| SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
+|-------|------------------|-----------------|
+| 1.| Command the
 
 
 
