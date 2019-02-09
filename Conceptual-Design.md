@@ -14,6 +14,12 @@
 
 5) Obstacle Detection.
 
+# **USER INTERACTION - SYSTEM BEHAVIOR TABLE**
+
+| USER INTERACTION | SYSTEM BEHAVIOR |
+|------------------|-----------------|
+| 
+
 
 
 
