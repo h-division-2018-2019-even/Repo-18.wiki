@@ -20,16 +20,26 @@
 
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
-| 1.| Press the switch on button. | It completes the circuit |
-| -| - | Electricity (energy) flow starts |
-| 2.| Press the switch off button. | It breaks the circuit |
-| -| - | Electricity (energy) flow stops |
+| 1.| Press the switch on button. | It completes the circuit. |
+| -| - | Electricity (energy) flow starts. |
+| 2.| Press the switch off button. | It breaks the circuit. |
+| -| - | Electricity (energy) flow stops. |
 
 (2) MOVEMENT
 
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
-| 1.| Command the
+| 1.| Command the bot to move. | System reads the command. |
+| - | - | The bot moves in the specified direction. |
+
+(3) DIGGING AND STORING
+
+| SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
+|-------|------------------|-----------------|
+| 1. | Command the bot to start digging and store the samples | Receives the command. |
+| - | - | Starts digging. |
+| - | - | Stores the excavated sample in storage compartments. |
+
 
 
 
