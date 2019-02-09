@@ -25,20 +25,29 @@
 | 2.| Press the switch off button. | It breaks the circuit. |
 | -| - | Electricity (energy) flow stops. |
 
-(2) MOVEMENT
+(2) MOVEMENT AND OBSTACLE DETECTION
 
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
-| 1.| Command the bot to move. | System reads the command. |
-| - | - | The bot moves in the specified direction. |
+| 1.| Command the bot to move. | Read the command. |
+| - | - | Move in the specified direction. |
+| - | - | Detect the obstacle(s) (if any) and change the direction. |
 
 (3) DIGGING AND STORING
 
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
-| 1. | Command the bot to start digging and store the samples | Receives the command. |
-| - | - | Starts digging. |
-| - | - | Stores the excavated sample in storage compartments. |
+| 1. | Command the bot to start digging and store the samples | Receive the command. |
+| - | - | Start digging. |
+| - | - | Store the excavated sample in storage compartments. |
+
+(4) MOISTURE DETECTION
+
+| SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
+|-------|------------------|-----------------|
+| 1. | Command the bot to detect moisture. | Recieve the command. |
+| - | - | Analyse the amount of moisture in the collected sample. |
+| - | - | Display the result. |
 
 
 
