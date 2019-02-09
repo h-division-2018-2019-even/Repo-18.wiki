@@ -4,5 +4,17 @@
 
 # **LIST OF MAIN FUNCTIONS OF A SYSTEM**
 
+1) Dig the soil.
+
+2) Wireless Interface.
+
+3) Sample Storage.
+
+4) Moisture Detection.
+
+5) Obstacle Detection.
+
+
+
 
 
