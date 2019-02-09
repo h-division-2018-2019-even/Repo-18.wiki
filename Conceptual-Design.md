@@ -49,6 +49,10 @@
 | - | - | Analyse the amount of moisture in the collected sample. |
 | - | - | Display the result. |
 
+# **MORPHOLOGICAL CHART**
+
+
+
 
 
 
