@@ -53,7 +53,7 @@
 
 | FUNCTIONS/SUB-FUNCTIONS | MEANS 1 | MEANS 2 |
 |-------------------------|---------|---------|
-| LOCOMOTION/MOVEMENT | ![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg) | ![](http://4.imimg.com/data4/FM/FE/GLADMIN-182152/jcb-tyres-500x500.jpg) |
+| LOCOMOTION/MOVEMENT | ![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg) | ![](http://www.tractionnews.com/wp-content/uploads/2018/03/Copy-of-Copy-of-Copy-of-%C2%A9-Continental-Tire-5-2.jpg) |
 
 
 
