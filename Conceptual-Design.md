@@ -51,6 +51,11 @@
 
 # **MORPHOLOGICAL CHART**
 
+| FUNCTIONS/SUB-FUNCTIONS | MEANS 1 | MEANS 2 |
+|-------------------------|---------|---------|
+| LOCOMOTION/MOVEMENT | ![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg) | ![](http://4.imimg.com/data4/FM/FE/GLADMIN-182152/jcb-tyres-500x500.jpg) |
+
+
 
 
 
