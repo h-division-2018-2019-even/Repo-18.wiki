@@ -55,6 +55,7 @@
 |-------------------------|---------|---------|---------|
 | LOCOMOTION/MOVEMENT | ![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg) Track and Wheels | ![](http://www.tractionnews.com/wp-content/uploads/2018/03/Copy-of-Copy-of-Copy-of-%C2%A9-Continental-Tire-5-2.jpg) Tyres | ![](https://ae01.alicdn.com/kf/HTB1f5haNFXXXXchaXXXq6xXFXXXo/With-LD-1501-Servos-Controller-Assembled-18DOF-Aluminium-Hexapod-Spider-Six-Legs-Robot.jpg) Robotic Legs |
 | DIGGING | ![](http://s7d2.scene7.com/is/image/Caterpillar/CM20150513-37094-13617?$cc-s$) Bucket | ![](https://image.made-in-china.com/202f0j00VNMEdTkyLouv/Stone-Hammer-Excavator-Hammer-Excavator-Demolition-Hammer-Jack-Hammer-Parts.jpg) Stone Hammer | ![](https://rockettools.de/images/products/L/1000658_01.jpg) Earth Auger |
+| Obstacle Detection | ![](https://howtomechatronics.com/wp-content/uploads/2016/07/Rotary-Encoder-Arduino-Tutorial-Example.jpg) Wheel Encoder | ![](https://images-na.ssl-images-amazon.com/images/I/61l3Z6InqBL._SX679_.jpg) IR Range Sensor | ![](https://5.imimg.com/data5/AN/CW/MY-22955615/ultrasonic-sensor-module-hc-sr04-500x500.jpg) Ultrasonic Sensor |
 
 
 
