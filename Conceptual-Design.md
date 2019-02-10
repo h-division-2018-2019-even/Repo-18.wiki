@@ -53,7 +53,7 @@
 
 | FUNCTIONS/SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 |
 |-------------------------|---------|---------|---------|
-| LOCOMOTION/MOVEMENT | ![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg) | ![](http://www.tractionnews.com/wp-content/uploads/2018/03/Copy-of-Copy-of-Copy-of-%C2%A9-Continental-Tire-5-2.jpg) | ![](https://ae01.alicdn.com/kf/HTB1f5haNFXXXXchaXXXq6xXFXXXo/With-LD-1501-Servos-Controller-Assembled-18DOF-Aluminium-Hexapod-Spider-Six-Legs-Robot.jpg) |
+| LOCOMOTION/MOVEMENT | ![Track And Wheels](![](https://www.superdroidrobots.com/images/TD/TD-123-000.jpg)) | ![](http://www.tractionnews.com/wp-content/uploads/2018/03/Copy-of-Copy-of-Copy-of-%C2%A9-Continental-Tire-5-2.jpg) | ![](https://ae01.alicdn.com/kf/HTB1f5haNFXXXXchaXXXq6xXFXXXo/With-LD-1501-Servos-Controller-Assembled-18DOF-Aluminium-Hexapod-Spider-Six-Legs-Robot.jpg) |
 | DIGGING | ![](http://s7d2.scene7.com/is/image/Caterpillar/CM20150513-37094-13617?$cc-s$) | ![](https://image.made-in-china.com/202f0j00VNMEdTkyLouv/Stone-Hammer-Excavator-Hammer-Excavator-Demolition-Hammer-Jack-Hammer-Parts.jpg) | ![](https://rockettools.de/images/products/L/1000658_01.jpg) |
 
 
