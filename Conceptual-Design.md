@@ -1,6 +1,9 @@
 #   **BLACK BOX REPRESENTATION**
 
-![blackbox](https://user-images.githubusercontent.com/46970523/52518614-f3d18800-2c72-11e9-8a6f-3194e3bc34bd.png)
+
+![screenshot 6](https://user-images.githubusercontent.com/46970523/52547439-bba28480-2ded-11e9-943d-09940efc6665.png)
+
+
 
 # **LIST OF MAIN FUNCTIONS OF A SYSTEM**
 
