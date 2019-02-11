@@ -6,13 +6,11 @@
 
 1) Dig the soil.
 
-2) Wireless Interface.
+2) Sample Storage.
 
-3) Sample Storage.
+3) Moisture Detection.
 
-4) Moisture Detection.
-
-5) Obstacle Detection.
+4) Obstacle Detection.
 
 # **USER INTERACTION - SYSTEM BEHAVIOR**
 
