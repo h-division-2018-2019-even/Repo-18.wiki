@@ -8,7 +8,7 @@
 |6) |	What is the maximum weight of the bot?| 3 kg. |Constraint
 |7) |   What is the minimum amount of sample should the bot collect? | 5 cubic cm. | Constraint
 |8) | How deep do you want the bot to dig the soil? | At least 5 cm. | Constraint 
-|9) | What are the maximum dimensions of the bot? | Should not exceed (30 X 20 X 10) cm. | Constraint
+|9) | What are the maximum dimensions of the bot? | Should not exceed (30 X 30 X 30) cm. | Constraint
 |10) |  Should the bot sense moisture level in the soil?| Yes, it should. |Function
 |11) |   Should the bot detect the obstacle?| Yes, it should. |Function
 |12) |  Should the bot store the collected sample? | Yes, it should. | Function 
