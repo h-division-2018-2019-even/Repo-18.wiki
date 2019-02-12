@@ -22,15 +22,14 @@
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
 | 1.| Press the switch on button. | It completes the circuit. |
-| -| - | Electricity (energy) flow starts. |
 | 2.| Press the switch off button. | It breaks the circuit. |
-| -| - | Electricity (energy) flow stops. |
+
 
 (2) MOVEMENT AND OBSTACLE DETECTION
 
 | SR.NO | USER INTERACTION | SYSTEM BEHAVIOR |
 |-------|------------------|-----------------|
-| 1.| Command the bot to move. | Read the command. |
+| 1.| Command the bot to move. | Receive the command. |
 | - | - | Move in the specified direction. |
 | - | - | Detect the obstacle(s) (if any) and change the direction. |
 
