@@ -60,6 +60,8 @@
 | WIRELESS CONTROL INTERFACE | ![](https://store.nerokas.co.ke/image/cache/catalog/ESP8266MOD%20-1-600x600-500x500.jpg) WiFi Module | ![](http://www.embededstudio.com/wp-content/uploads/2018/01/font-b-RF-b-font-Wireless-Transmitter-and-font-b-Receiver-b-font-Link-Kit.jpg) RF Module(Transmitter 433MHz and Reciever) | ![](https://hallroad.org/images/detailed/9/BK3231_SPP-C_Arduino_Bluetooth_Module_Replace_HC06_And_HC05_Module.jpg) Bluetooth Module |  |
 
 
+# CONCEPTUAL DESIGNS
+
 
 
 
