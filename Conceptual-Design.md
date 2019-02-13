@@ -49,6 +49,10 @@
 | - | - | Analyse the amount of moisture in the collected sample. |
 | - | - | Display the result. |
 
+# **FUNCTIONAL TREE**
+
+
+
 # **MORPHOLOGICAL CHART**
 
 | FUNCTIONS/SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
