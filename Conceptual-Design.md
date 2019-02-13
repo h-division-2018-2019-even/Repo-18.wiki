@@ -51,7 +51,7 @@
 
 # **FUNCTIONAL TREE**
 
-
+![functional tree](https://user-images.githubusercontent.com/46970523/52731647-3c2ad600-2fe4-11e9-866d-9b37fa6e2d7a.png)
 
 # **MORPHOLOGICAL CHART**
 
