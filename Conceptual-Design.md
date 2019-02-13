@@ -53,6 +53,11 @@
 
 ![functional tree](https://user-images.githubusercontent.com/46970523/52731647-3c2ad600-2fe4-11e9-866d-9b37fa6e2d7a.png)
 
+# **GLASS BOX**
+
+![glassbox](https://user-images.githubusercontent.com/46970523/52739818-bb75d500-2ff7-11e9-849d-3bf10a63dc37.png)
+![screenshot 11](https://user-images.githubusercontent.com/46970523/52739918-e9f3b000-2ff7-11e9-8aa5-fc20f2e3356b.png)
+
 # **MORPHOLOGICAL CHART**
 
 | FUNCTIONS/SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 |
