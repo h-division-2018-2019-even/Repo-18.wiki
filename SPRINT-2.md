@@ -10,6 +10,7 @@
 | 6 | Connecting Wires  |
 | 7 | 2 Dummy Shaft  |
 | 8 | Nut and Bolts  |
+| 9 | High RPM (28000 rpm) DC Motor |
 
 # INTERACTION ASPECT
 
