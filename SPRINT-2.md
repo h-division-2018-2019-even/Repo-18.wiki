@@ -14,6 +14,7 @@
 | 10 | Fan |
 | 11 | 1 One Channel Relay |
 | 12 | 12 V Lead-Acid Battery |
+| 13 | Plastic Bottle |
 
 # INTERACTION ASPECT
 
