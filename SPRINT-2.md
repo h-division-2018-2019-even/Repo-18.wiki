@@ -11,6 +11,7 @@
 | 7 | 2 Dummy Shaft  |
 | 8 | Nut and Bolts  |
 | 9 | High RPM (28000 rpm) DC Motor |
+| 10 | Fan |
 
 # INTERACTION ASPECT
 
