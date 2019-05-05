@@ -12,9 +12,12 @@
 
 # INTERACTION ASPECT
 
+The excavated sample is stored. Data is passed from control subsystem to excavation and storage subsystem. We need to fix the position of the bot for starting the sample collection.The data of the moisture content present in the soil is displayed.
+
 # PROGRAM
 
 https://github.com/h-division-2018-2019-even/Repo-18/blob/master/VACUUM%20SUBSYSTEM
 
 # IMAGES OF SUBSYSTEM 
+
 
